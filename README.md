@@ -4,7 +4,7 @@ A small learning app built in React Native (Expo + TypeScript) for the Learning 
 Users browse a course catalogue, search it by keyword, open a course to see its lessons, mark
 lessons as completed, and read full lesson content.
 
-> **Demo:** screenshots below · [screen recording](#screenshots)
+> **Demo:** screenshots below · [screenshots](#screenshots)
 
 ## Features
 
