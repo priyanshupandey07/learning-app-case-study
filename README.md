@@ -8,6 +8,7 @@ lessons as completed, and read full lesson content.
 
 ## Features
 
+- **Welcome screen** — a lightweight landing page into the catalogue
 - **Course list** fetched from a mock API — title, short description, lesson count
 - **Keyword search** over title *and* description (case-insensitive, debounced 250 ms)
 - **Lesson list** per course with tap-to-toggle completion (local state only, per the brief)
@@ -165,6 +166,16 @@ navigation from the detail screen.
 
 ## Screenshots
 
-| Courses | Search | Lessons | Detail | Error state |
-|---|---|---|---|---|
-| _screenshot_ | _screenshot_ | _screenshot_ | _screenshot_ | _screenshot_ |
+Captured on a physical Android device via Expo Go.
+
+| Welcome | Courses | Search |
+|---|---|---|
+| <img src="screenshots/welcome.jpg" width="240"> | <img src="screenshots/courses.jpg" width="240"> | <img src="screenshots/search.jpg" width="240"> |
+
+| No results | Lessons | Completed |
+|---|---|---|
+| <img src="screenshots/search-empty.jpg" width="240"> | <img src="screenshots/lessons.jpg" width="240"> | <img src="screenshots/lessons-completed.jpg" width="240"> |
+
+| Course progress | Empty course | Lesson detail | Error state |
+|---|---|---|---|
+| <img src="screenshots/courses-progress.jpg" width="180"> | <img src="screenshots/empty-course.jpg" width="180"> | <img src="screenshots/lesson-detail.jpg" width="180"> | <img src="screenshots/error.png" width="180"> |
