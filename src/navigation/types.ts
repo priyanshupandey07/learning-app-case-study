@@ -6,6 +6,7 @@ import { Lesson } from '../types/models';
  * so a wrong param name is a compile error, not a runtime crash.
  */
 export type RootStackParamList = {
+  Welcome: undefined;
   CourseList: undefined;
   LessonList: { courseId: string; courseTitle: string };
   LessonDetail: { courseId: string; lesson: Lesson };
